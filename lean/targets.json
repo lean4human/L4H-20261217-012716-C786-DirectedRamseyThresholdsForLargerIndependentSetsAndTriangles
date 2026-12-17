@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012716-C786-DirectedRamseyThresholdsForLargerIndependentSetsAndTriangles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8ff898f45b1508181d8a2d1bebfabe10d0995cc339c54177ed0f810d8f02f238",
+      "source": {
+        "revision": "a115f5b7537dcd1e498ce413c93b68744a3a648c",
+        "path": "README.md",
+        "sha256": "07220ffa42e1f2cdfcb75d6bcbadb72f5d8e9be94d9d0bab8d8acfc5c132cc67",
+        "authors": [
+          "Ferdinand Ihringer",
+          "Deepak Rajendraprasad",
+          "Thilo Weinert"
+        ],
+        "locator": "Ihringer, Rajendraprasad and Weinert, arXiv:1707.09556v3, Theorem 1.1, Proposition 3.4 and Section 4.",
+        "prior_credit": "Ihringer, Rajendraprasad and Weinert proved both exact values. Their oriented graphs transfer to the directed graph convention by selecting one arc per bidirectional pair, preserving all independent sets and every arc of a transitive tournament found in the selected graph."
+      },
+      "reading": {
+        "en": {
+          "statement": "The exact thresholds for an independent set of four or five vertices versus a transitive triangle are $k(4,3)=15$ and $k(5,3)=23$.",
+          "title": "Exact directed Ramsey thresholds for independent sets of four or five vertices versus a transitive triangle",
+          "value": "The target gives the two exact finite thresholds and retains the fourteen- and twenty-two-vertex obstructions implicit in the equalities."
+        },
+        "zh": {
+          "statement": "四、五顶点独立集对传递三角形的精确阈值分别是 $k(4,3)=15$ 和 $k(5,3)=23$。",
+          "title": "四、五顶点独立集对传递三角形的精确有向 Ramsey 阈值",
+          "value": "固定目标给出两个精确有限阈值，并保留等式所要求的十四顶点和二十二顶点反例。"
+        }
+      }
+    }
+  }
 }
